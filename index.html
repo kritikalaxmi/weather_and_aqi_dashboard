@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Weather & AQI Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Smart Weather & AQI Dashboard</h1>
+  <p class="subtitle">Turning weather and air quality data into actionable outdoor insights</p>
+</header>
+
+<main>
+
+  <!-- WEATHER SECTION -->
+  <section class="section">
+    <h2>Check Weather & Air Quality</h2>
+
+    <div class="row">
+      <input id="cityInput" placeholder="Enter city name">
+      <button onclick="getWeather()">Search</button>
+    </div>
+
+    <div class="weather-box">
+      <h3 id="cityName">—</h3>
+      <p id="displayDate" class="date-label"></p>
+
+      <div class="grid">
+        <div>Temperature: <span id="temp">—</span> °C</div>
+        <div>Humidity: <span id="humidity">—</span> %</div>
+        <div>Wind Speed: <span id="wind">—</span> m/s</div>
+        <div>AQI: <span id="aqi">—</span></div>
+      </div>
+
+      <div id="healthAdvice" class="advice"></div>
+    </div>
+  </section>
+
+  <!-- ACTIVITY PLANNER -->
+  <section class="section highlight">
+    <h2>Smart Activity Planner</h2>
+
+    <div class="row">
+      <select id="activity">
+        <option value="">Select activity</option>
+        <option>Running</option>
+        <option>Jogging</option>
+        <option>Cycling</option>
+        <option>Walking</option>
+        <option>Picnic</option>
+      </select>
+
+      <select id="day">
+        <option value="0">Today</option>
+        <option value="1">Tomorrow</option>
+        <option value="2">Day After Tomorrow</option>
+      </select>
+
+      <button onclick="planActivity()">Plan</button>
+    </div>
+
+    <div id="activityResult" class="result-box"></div>
+  </section>
+
+  <!-- CITY COMPARISON -->
+  <section class="section">
+    <h2>Compare Cities</h2>
+
+    <div class="row">
+      <input id="compare1" placeholder="City 1">
+      <input id="compare2" placeholder="City 2">
+      <button onclick="compareCities()">Compare</button>
+    </div>
+
+    <div id="compareResult" class="compare-box"></div>
+  </section>
+
+</main>
+
+<footer>
+  <p>Turning weather and air quality data into actionable outdoor insights.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
