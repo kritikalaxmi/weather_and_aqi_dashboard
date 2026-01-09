@@ -1,4 +1,4 @@
-const API_KEY = "4c28c579486fabea30a0a195193c7117";
+const API_KEY = OPENWEATHER_API_KEY;
 
 /* Global state */
 let currentAQI = null;
